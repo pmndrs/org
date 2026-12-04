@@ -14,7 +14,7 @@ Every declarative framework in this space reimplements its own opinionated abstr
 | `@threlte/extras`    | Threlte (Svelte)   | Roughly 150                 |
 | `angular-three-soba` | Angular Three      | 71, across 9 categories     |
 
-These opinionated abstractions (hooks, components, composables) improve the DX, but they fall short outside basic demos. For enterprise-level complexity, users often replace them with a custom implementation. With the rise of AI, users also use agentic tools to build their own abstractions.
+These opinionated abstractions (hooks, components, composables) improve the DX, but they fall short outside basic demos. For enterprise-level complexity, users often replace them with a custom implementation. With the rise of AI, users also use agentic tools to build their own abstractions. Increasingly, the future of AI driven decelopment resembles and algebra, where we compose from simpler parts more complex behavior.
 
 A registry addresses both problems. A registry is a hosted catalog of source files. A command copies an item (a component, material, or helper) from the registry into the user's project, instead of installing a package into `node_modules`. One implementation can serve every framework, and users own and edit the code they install.
 
@@ -22,13 +22,13 @@ A registry also lets us support vanilla three.js and gives users a way to contri
 
 ## Goals
 
-A successful completion of this initiative will deliver a pilot registry with three items, installable into React, Vue, Svelte, Angular, and vanilla three.js projects, and a written recommendation on whether to extend it ecosystem-wide.
+A successful completion of this initiative will deliver a pilot registry with three items, installable into React, Vue, Svelte, Angular, and vanilla three.js projects, and a written recommendation on whether to extend it ecosystem wide.
 
 - Each pilot item has one framework-agnostic implementation where practical, with a thin adapter (a small framework-specific wrapper) per framework. Adapters may be generated where possible, but generation is not a requirement.
 - Users install a pilot item into their own project with one command.
 - Users choose between a WebGL variant and a WebGPU/TSL variant, where the registry defines one.
-- Installed code is readable, un-minified, and safe to hand-edit.
-- Agents can discover and install pilot items through an MCP server and agent-optimized documentation.
+- Installed code is readable, unminified, and safe to hand edit.
+- Agents can discover and install pilot items through an MCP server and agent optimized documentation.
 - A documented process for users to contribute new items.
 
 ## Scope
@@ -37,9 +37,9 @@ The initiative covers a pmndrs registry (the items, their conventions, and how u
 
 Included:
 
-- Tooling to discover and install items, including an MCP server for agents.
-- Shared framework-agnostic implementations where practical.
-- `MeshTransmissionMaterial`, to validate a mostly framework-independent abstraction.
+- Tooling to discover and install items, including an MCP server for agents, CLI and possibly a website.
+- Shared framework agnostic implementations where practical.
+- `MeshTransmissionMaterial`, to validate a mostly framework independent abstraction.
 - `OrbitControls`, to validate an abstraction that needs framework lifecycle and state integration.
 - A WebGPU/TSL item, to validate WebGPU/TSL abstractions.
 - Contribution guidelines for new items.
@@ -68,10 +68,3 @@ The shadcn/ui CLI copies component source files from a registry directly into a 
 threecn uses the same CLI to install React Three Fiber scenes as editable TypeScript source files. [threecn installation guide](https://threecn.dev/docs/installation)
 
 Unity Package Manager lets installed packages offer optional samples. Importing a sample copies its files, such as C# scripts and shaders, into the project's `Assets` folder for editing. [Unity package samples documentation](https://docs.unity.com/en-us/engine/6000.6/manual/packages-list/cus-pkg-lp/cus-pkg-development/cus-samples)
-
-This initiative explores applying that model to three.js abstractions. The specific registry implementation and tooling stay open to experimentation and feedback.
-
-## Open questions
-
-- Should the existing npm abstractions go into maintenance mode or deprecation once a registry item exists for them?
-- Can an existing open registry protocol express what we need (framework adapters, renderer variants, shared implementations)? If not, do we extend one or build our own?
