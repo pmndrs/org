@@ -63,7 +63,13 @@ Excluded:
 
 ## Prior art
 
-Delivering source files directly into a user's project, rather than only through packages in `node_modules`, is now a popular distribution model in the web ecosystem. This initiative explores applying that model to three.js abstractions. The specific registry implementation and tooling stay open to experimentation and feedback.
+The shadcn/ui CLI copies component source files from a registry directly into a user's project, where they can edit them. [shadcn/ui registry documentation](https://ui.shadcn.com/docs/registry)
+
+threecn uses the same CLI to install React Three Fiber scenes as editable TypeScript source files. [threecn installation guide](https://threecn.dev/docs/installation)
+
+Unity Package Manager lets installed packages offer optional samples. Importing a sample copies its files, such as C# scripts and shaders, into the project's `Assets` folder for editing. [Unity package samples documentation](https://docs.unity.com/en-us/engine/6000.6/manual/packages-list/cus-pkg-lp/cus-pkg-development/cus-samples)
+
+This initiative explores applying that model to three.js abstractions. The specific registry implementation and tooling stay open to experimentation and feedback.
 
 ## Open questions
 
