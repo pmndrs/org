@@ -14,7 +14,7 @@ Every declarative framework in this space reimplements its own opinionated abstr
 | `@threlte/extras`    | Threlte (Svelte)   | Roughly 150                 |
 | `angular-three-soba` | Angular Three      | 71, across 9 categories     |
 
-These opinionated abstractions (hooks, components, composables) improve the DX, but they fall short outside basic demos. For enterprise-level complexity, users often replace them with a custom implementation. With the rise of AI, users also use agentic tools to build their own abstractions. Increasingly, the future of AI driven decelopment resembles and algebra, where we compose from simpler parts more complex behavior.
+These opinionated abstractions (hooks, components, composables) improve the DX, but they fall short outside basic demos. For enterprise-level complexity, users often replace them with a custom implementation. With the rise of AI, users also use agentic tools to build their own abstractions. Increasingly, the future of AI driven development resembles an algebra, where we compose from simpler parts more complex behavior.
 
 A registry addresses both problems. A registry is a hosted catalog of source files. A command copies an item (a component, material, or helper) from the registry into the user's project, instead of installing a package into `node_modules`. One implementation can serve every framework, and users own and edit the code they install.
 
