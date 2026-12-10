@@ -1,18 +1,18 @@
 # Registry
 
-**Status: Proposal**<br>
+**Status: Active**<br>
 **Lead dev: Alvaro Saburido**
 
 ## Motivations
 
 Every declarative framework in this space reimplements its own opinionated abstractions over three.js materials, helpers, and scene extensions. Each reimplementation is a real, ongoing maintenance burden for its authors, and the same job is done four times over. Counts are from each library's documentation:
 
-| Library              | Framework          | Documented count            |
-| -------------------- | ------------------ | --------------------------- |
-| `@react-three/drei`  | React Three Fiber  | 126, across 12 categories   |
-| `@tresjs/cientos`    | TresJS (Vue)       | 101, across 10 categories   |
-| `@threlte/extras`    | Threlte (Svelte)   | Roughly 150                 |
-| `angular-three-soba` | Angular Three      | 71, across 9 categories     |
+| Library              | Framework         | Documented count          |
+| -------------------- | ----------------- | ------------------------- |
+| `@react-three/drei`  | React Three Fiber | 126, across 12 categories |
+| `@tresjs/cientos`    | TresJS (Vue)      | 101, across 10 categories |
+| `@threlte/extras`    | Threlte (Svelte)  | Roughly 150               |
+| `angular-three-soba` | Angular Three     | 71, across 9 categories   |
 
 These opinionated abstractions (hooks, components, composables) improve the DX, but they fall short outside basic demos. For enterprise-level complexity, users often replace them with a custom implementation. With the rise of AI, users also use agentic tools to build their own abstractions. Increasingly, the future of AI driven development resembles an algebra, where we compose from simpler parts more complex behavior.
 
